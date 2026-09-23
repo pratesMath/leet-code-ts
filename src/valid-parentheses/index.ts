@@ -68,3 +68,8 @@ function isValidV2(input: string): boolean {
 
   return closingExpectedStack.length === 0;
 };
+console.log(isValidV2("()"));
+console.log(isValidV2("()[]{}"));
+console.log(isValidV2("(]"));
+console.log(isValidV2("([])"));
+console.log(isValidV2("([)]"));
