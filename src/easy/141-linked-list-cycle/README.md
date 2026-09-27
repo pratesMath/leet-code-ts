@@ -86,7 +86,7 @@ Atende diretamente à provocação de _Follow-up_ do LeetCode ao resolver o prob
 - **Complexidade de Tempo:** $O(n)$ — se houver um ciclo, o ponteiro rápido alcançará o lento em no máximo $K$ iterações, onde $K$ é o tamanho do ciclo.
 - **Complexidade de Espaço:** $O(1)$ — utiliza apenas duas variáveis de ponteiro locais na pilha de execução (_stack_), sem alocar objetos adicionais na Heap do V8.
 
-### Por que a Solução 2 é a Escolha do Engenheiro Sênior?
+### Por que a Solução 2 é uma escolha melhor?
 
 1. **Eficiência de Memória:** A **Solução 1** pode estourar o limite de memória para listas gigantes (ex: $10^6$ nós) devido ao crescimento proporcional do `Set`. A **Solução 2** utiliza estritamente 2 ponteiros, independente da quantidade de nós.
 2. **Pressão no Garbage Collector:** No ecossistema Node.js, não criar estruturas adicionais dentro do loop significa evitar alocação de objetos descartáveis na Heap, reduzindo as interrupções por coleta de lixo (_GC pauses_).
