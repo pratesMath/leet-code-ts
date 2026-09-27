@@ -30,7 +30,9 @@ Constraints:
 - `0 <= s.length <= 10**5`;
 - s consists of English letters, digits, symbols and spaces;
 
-ZZZ
+---
+
+<h2> Minha explicação</h2>
 
 O desafio **3. Longest Substring Without Repeating Characters** consiste em encontrar a maior sequência contínua de caracteres (substring) dentro de uma string `s` que não contenha nenhum caractere duplicado.
 

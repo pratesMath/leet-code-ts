@@ -60,7 +60,7 @@ Essa abordagem é conhecida como **Algoritmo de Kadane**, uma aplicação cláss
 
 Calcula a soma de todas as combinações possíveis de sub-arrays com dois loops aninhados. Valide a resposta em `./index.ts -> maxSub-Array()`.
 
-> **Aviso de Entrevista:** Com $N\le 10^5$, esta solução atinge $O(n^2)$ de tempo e gera estouro de tempo (_Time Limit Exceeded_) no LeetCode. Serve para demonstrar a evolução de raciocínio.
+> **Aviso:** Com $N\le 10^5$, esta solução atinge $O(n^2)$ de tempo e gera estouro de tempo (_Time Limit Exceeded_) no LeetCode. Serve para demonstrar a evolução de raciocínio.
 
 - **Complexidade de Tempo:** $O(n^2)$ — avalia $n(n+1)/2$ sub-arrays.
 - **Complexidade de Espaço:** $O(1)$ — alocação constante.
