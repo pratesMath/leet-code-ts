@@ -36,11 +36,11 @@ O desafio **98. Validate Binary Search Tree** pede para verificar se uma árvore
 
 As regras para uma BST ser válida são:
 
-1. A subárvore esquerda de um nó contém **apenas** nós com valores **estritamente menores** que o valor do nó pai.
+1. A sub-árvore esquerda de um nó contém **apenas** nós com valores **estritamente menores** que o valor do nó pai.
 
-2. A subárvore direita de um nó contém **apenas** nós com valores **estritamente maiores** que o valor do nó pai.
+2. A sub-árvore direita de um nó contém **apenas** nós com valores **estritamente maiores** que o valor do nó pai.
 
-3. Todas as subárvores esquerdas e direitas também devem ser BSTs válidas.
+3. Todas as sub-árvores esquerdas e direitas também devem ser BSTs válidas.
 
 ### A Lógica por Trás do Problema
 
@@ -59,7 +59,7 @@ Veja o **Exemplo 2**:
 
 ```
 
-Localmente, o nó `4` tem filho esquerdo `3` ($3 < 4$) e filho direito `6` ($6 > 4$). Porém, o nó `3` está na subárvore **direita** da raiz `5`. Como $3 < 5$, a regra global de BST foi violada.
+Localmente, o nó `4` tem filho esquerdo `3` ($3 < 4$) e filho direito `6` ($6 > 4$). Porém, o nó `3` está na sub-árvore **direita** da raiz `5`. Como $3 < 5$, a regra global de BST foi violada.
 
 #### Como Resolver Corretamente
 
@@ -99,6 +99,6 @@ Valida cada nó contra limites dinâmicos `[min, max]` em tempo real com retorno
 - **Time Complexity:** $O(N)$ — no pior caso visita cada nó uma única vez. Se encontrar um nó inválido no início da árvore, interrompe a execução imediatamente em $O(1)$.
 - **Space Complexity:** $O(H)$ — onde $H$ é a altura da árvore. Para árvores balanceadas o consumo na pilha de execução é $O(\log N)$, e no pior caso (árvore totalmente inclinada) é $O(N)$. Não aloca memória para arrays no Heap.
 
-### Visão de Engenheiro Sênior
+### Observações
 
 A **Solução 2** é a escolha ideal. Ela elimina a necessidade de armazenar o histórico de nós em um array intermediário, reduzindo o consumo de memória no Heap do Node.js de $O(N)$ para $O(H)$ e permitindo a interrupção precoce da travessia assim que o primeiro nó inválido é detectado.
